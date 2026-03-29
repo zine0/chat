@@ -1,0 +1,4 @@
+name: websocket
+method: GET
+url: ws://localhost:3000/ws?user_name=a
+protocol: websocket

@@ -1,0 +1,9 @@
+name: user_register
+method: POST
+url: http://localhost:3000/user
+body:
+  type: json
+  content: |-
+    {
+      "user_name":"b"
+    }
